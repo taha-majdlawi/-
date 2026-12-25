@@ -34,7 +34,7 @@
     <string name="confirm_copy_text">Your phone will ask for permission. Press “Install”.\n\nIf it says installing is not allowed, press “Settings”, turn the switch on, then go back.</string>
     <string name="app_installing">Copying…</string>
     <string name="copy_done_title">The second copy is ready</string>
-    <string name="copy_done_text">%1$s now has two copies. The second one is empty: open it and sign in with the other account.</string>
+    <string name="copy_done_text">%1$s now has two copies. The first time, open the second copy and sign in with the other account.</string>
     <string name="open_now">Open it</string>
     <string name="later">Later</string>
     <string name="copy_failed_title">The app was not copied</string>

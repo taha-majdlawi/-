@@ -34,7 +34,7 @@
     <string name="confirm_copy_text">سيطلب الهاتف موافقتك. اضغط «تثبيت».\n\nإذا ظهر أن التثبيت غير مسموح، اضغط «الإعدادات» وشغّل المفتاح ثم ارجع.</string>
     <string name="app_installing">جارٍ النسخ…</string>
     <string name="copy_done_title">النسخة الثانية جاهزة</string>
-    <string name="copy_done_text">أصبح لديك نسختان من %1$s. النسخة الثانية فارغة: افتحها وسجّل الدخول بالحساب الآخر.</string>
+    <string name="copy_done_text">أصبح لديك نسختان من %1$s. في المرة الأولى، افتح النسخة الثانية وسجّل الدخول بالحساب الآخر.</string>
     <string name="open_now">افتحها</string>
     <string name="later">لاحقًا</string>
     <string name="copy_failed_title">لم يُنسخ التطبيق</string>
