@@ -7,6 +7,7 @@ import android.content.SharedPreferences;
 public class LocalStorageManager {
     public static final String PREF_HAS_SETUP = "has_setup";
     public static final String PREF_AUTH_KEY = "auth_key";
+    public static final String PREF_PENDING_COPY = "pending_copy";
 
     private static LocalStorageManager sInstance = null;
     private SharedPreferences mPrefs = null;

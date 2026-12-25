@@ -15,6 +15,7 @@ import android.os.Bundle;
 import android.os.IBinder;
 import android.os.RemoteException;
 import android.os.StrictMode;
+import android.os.SystemClock;
 import android.widget.Toast;
 
 import androidx.annotation.NonNull;
@@ -34,7 +35,6 @@ import java.io.InputStream;
 import java.io.OutputStream;
 import java.util.ArrayList;
 import java.util.Arrays;
-import java.util.Date;
 import java.util.List;
 import java.util.UUID;
 
@@ -72,30 +72,28 @@ public class DummyActivity extends Activity {
 
     private static boolean sHasRequestedPermission = false;
 
-    // A state variable to record the last time DummyActivity was informed that someone
-    // in the same process needs to call an action without signature
-    // Since they must be in the same process as DummyActivity, it will be totally fine
-    // to share a memory state
-    private static volatile long sLastSameProcessRequest = -1;
+    // Lets code in this same process call an action without a signature.
+    // The token never leaves the process except in the intent it was made for, and works once.
+    // It has a long lifetime because starting an activity can take many seconds on a slow phone.
+    private static final long SAME_PROCESS_TIMEOUT_MS = 2 * 60 * 1000;
+    private static String sSameProcessToken = null;
+    private static long sSameProcessTime = 0;
 
-    // Register that an intent will be sent to this Activity without signature
-    // from the same process. Each registration is allowed for at most 5 seconds.
     public static synchronized void registerSameProcessRequest(Intent intent) {
-        sLastSameProcessRequest = new Date().getTime();
-        intent.putExtra("is_same_process", true);
+        sSameProcessToken = UUID.randomUUID().toString();
+        sSameProcessTime = SystemClock.elapsedRealtime();
+        intent.putExtra("same_process_token", sSameProcessToken);
     }
 
     private static synchronized boolean checkSameProcessRequest(Intent intent) {
-        if (!intent.getBooleanExtra("is_same_process", false)) return false;
-        if (sLastSameProcessRequest == -1) return false;
-
-        boolean ret = new Date().getTime() - sLastSameProcessRequest <= 5000 // Timeout 5s
-                && ACTIONS_ALLOWED_WITHOUT_SIGNATURE_SAME_PROCESS.contains(intent.getAction());
-        if (ret) {
-            sLastSameProcessRequest = -1; // Revoke the registered request
+        if (sSameProcessToken == null
+                || !sSameProcessToken.equals(intent.getStringExtra("same_process_token"))
+                || !ACTIONS_ALLOWED_WITHOUT_SIGNATURE_SAME_PROCESS.contains(intent.getAction())) {
+            return false;
         }
 
-        return ret;
+        sSameProcessToken = null; // Revoke the registered request
+        return SystemClock.elapsedRealtime() - sSameProcessTime <= SAME_PROCESS_TIMEOUT_MS;
     }
 
     private boolean mIsProfileOwner = false;

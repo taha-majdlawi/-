@@ -74,6 +74,8 @@ public class MainActivity extends AppCompatActivity {
     private MessageView mMessage;
     private AppPickerAdapter mPicker;
     private int mPage = 0;
+    // True until the first refresh() after connecting to both services
+    private boolean mStarting = false;
 
     // Second copies, as last seen by refresh()
     private List<ApplicationInfoWrapper> mCopies = new ArrayList<>();
@@ -229,6 +231,7 @@ public class MainActivity extends AppCompatActivity {
             mServiceWork = IShelterService.Stub.asInterface(extra.getBinder("service"));
             registerStartActivityProxies();
             startKiller();
+            mStarting = true;
             refresh(true);
         } else {
             showSpaceOff();
@@ -274,6 +277,10 @@ public class MainActivity extends AppCompatActivity {
                                 if (isDestroyed()) return;
                                 showLists(shownCopies, shownApps);
                                 if (goHome) showPage(R.id.page_home);
+                                if (mStarting) {
+                                    mStarting = false;
+                                    showPendingCopy();
+                                }
                             });
                         }
                     }, false);
@@ -361,6 +368,7 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void copy(ApplicationInfoWrapper app) {
+        mStorage.setString(LocalStorageManager.PREF_PENDING_COPY, app.getPackageName());
         try {
             mServiceWork.installApp(app, new IAppInstallCallback.Stub() {
                 @Override
@@ -374,7 +382,9 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void onCopied(ApplicationInfoWrapper app, boolean success) {
+        // If we were restarted while the system was installing, showPendingCopy() takes over
         if (isDestroyed()) return;
+        mStorage.remove(LocalStorageManager.PREF_PENDING_COPY);
 
         if (!success) {
             new MaterialAlertDialogBuilder(this)
@@ -387,6 +397,21 @@ public class MainActivity extends AppCompatActivity {
         }
 
         refresh(true);
+        showCopied(app);
+    }
+
+    // The system may restart us during an installation when memory is low.
+    // Tell the user about the result once we are back.
+    private void showPendingCopy() {
+        String pending = mStorage.getString(LocalStorageManager.PREF_PENDING_COPY);
+        if (pending == null) return;
+        mStorage.remove(LocalStorageManager.PREF_PENDING_COPY);
+        for (ApplicationInfoWrapper app : mCopies) {
+            if (app.getPackageName().equals(pending)) showCopied(app);
+        }
+    }
+
+    private void showCopied(ApplicationInfoWrapper app) {
         new MaterialAlertDialogBuilder(this)
                 .setTitle(R.string.copy_done_title)
                 .setMessage(getString(R.string.copy_done_text, app.getLabel()))

@@ -7,7 +7,7 @@
     <string name="retry">Try again</string>
 
     <string name="setup_title">Two copies of one app</string>
-    <string name="setup_text">For example: two wallets on one phone, each with its own account.\n\nPress the button, then accept the screens your phone shows. This happens only once.</string>
+    <string name="setup_text">For example: two wallets on one phone, each with its own account.\n\nPress the button, then accept the screens your phone shows. They may mention “work” or an “admin”. That is normal.\n\nThis happens only once.</string>
     <string name="setup_note">No ads. Your copied apps use the internet as usual.</string>
     <string name="setup_start">Start</string>
     <string name="setup_wait_title">Please wait</string>
