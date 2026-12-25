@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">نسختان</string>
+    <string name="device_admin_desc">يُبقي النسخة الثانية من تطبيقاتك منفصلة عن الأولى.</string>
+    <string name="back">رجوع</string>
+    <string name="help">مساعدة</string>
+    <string name="cancel">إلغاء</string>
+    <string name="retry">حاول مرة أخرى</string>
+
+    <string name="setup_title">نسختان من التطبيق الواحد</string>
+    <string name="setup_text">مثلًا: محفظتان على هاتف واحد، ولكل محفظة حسابها.\n\nاضغط الزر، ثم وافق على الشاشات التي يعرضها الهاتف. هذه الخطوة مرة واحدة فقط.</string>
+    <string name="setup_note">بدون إعلانات. وتطبيقاتك المنسوخة تتصل بالإنترنت كالمعتاد.</string>
+    <string name="setup_start">ابدأ</string>
+    <string name="setup_wait_title">انتظر قليلًا</string>
+    <string name="setup_wait_text">نجهّز مكان النسخ الثانية…</string>
+    <string name="setup_failed_title">لم تكتمل الخطوة</string>
+    <string name="setup_failed_text">إذا ضغطت «إلغاء» فحاول مرة أخرى.\n\nإذا تكرر الأمر، فقد يكون على هاتفك «ملف عمل» من تطبيق آخر. احذفه من إعدادات الهاتف، من قسم الحسابات، ثم حاول مجددًا.</string>
+
+    <string name="loading">لحظة من فضلك…</string>
+    <string name="add_copy">انسخ تطبيقًا</string>
+    <string name="empty_title">لا توجد نسخ بعد</string>
+    <string name="empty_text">اضغط الزر في الأسفل، واختر التطبيق الذي تريد نسختين منه.</string>
+    <string name="copy_first">الأولى</string>
+    <string name="copy_second">الثانية</string>
+    <string name="open_copy">افتح %1$s: %2$s</string>
+    <string name="options">خيارات</string>
+    <string name="options_for">خيارات %1$s</string>
+
+    <string name="pick_title">أي تطبيق؟</string>
+    <string name="search">ابحث بالاسم</string>
+    <string name="pick_nothing">لا يوجد تطبيق بهذا الاسم. يجب أن يكون التطبيق مثبتًا على هاتفك أولًا.</string>
+    <string name="copy">انسخ</string>
+    <string name="copied_already">منسوخ</string>
+    <string name="confirm_copy_title">هل تريد نسخ %1$s؟</string>
+    <string name="confirm_copy_text">سيطلب الهاتف موافقتك. اضغط «تثبيت».\n\nإذا ظهر أن التثبيت غير مسموح، اضغط «الإعدادات» وشغّل المفتاح ثم ارجع.</string>
+    <string name="app_installing">جارٍ النسخ…</string>
+    <string name="copy_done_title">النسخة الثانية جاهزة</string>
+    <string name="copy_done_text">أصبح لديك نسختان من %1$s. النسخة الثانية فارغة: افتحها وسجّل الدخول بالحساب الآخر.</string>
+    <string name="open_now">افتحها</string>
+    <string name="later">لاحقًا</string>
+    <string name="copy_failed_title">لم يُنسخ التطبيق</string>
+    <string name="copy_failed_text">حاول مرة أخرى، واضغط «تثبيت» عندما يسألك الهاتف.</string>
+
+    <string name="option_names">غيّر الأسماء</string>
+    <string name="option_shortcut">ضع النسخة الثانية على الشاشة الرئيسية</string>
+    <string name="option_delete">احذف النسخة الثانية</string>
+    <string name="names_text">أعطِ كل نسخة اسمًا تعرفه، مثل «محفظتي» و«محفظة العائلة».</string>
+    <string name="save">حفظ</string>
+    <string name="delete_title">هل تريد حذف النسخة الثانية من %1$s؟</string>
+    <string name="delete_text">سيُسجَّل خروجك من النسخة الثانية وتُمسح بياناتها عن هذا الهاتف. النسخة الأولى لن تتأثر.</string>
+    <string name="delete">احذف</string>
+    <string name="delete_done">حُذفت النسخة الثانية</string>
+    <string name="unsupported_launcher">شاشتك الرئيسية لا تدعم إضافة الأيقونات</string>
+
+    <string name="space_off_title">النسخ الثانية متوقفة</string>
+    <string name="space_off_text">أوقف الهاتف «ملف العمل». شغّله من الرسالة التي يعرضها الهاتف أو من الإعدادات السريعة أعلى الشاشة، ثم حاول مرة أخرى.</string>
+    <string name="space_missing">أُزيلت النسخ الثانية من هذا الهاتف. افتح التطبيق لتجهيزها من جديد.</string>
+    <string name="launch_fail">تعذّر فتح هذا التطبيق</string>
+    <string name="service_title">نسختان</string>
+    <string name="service_desc">جاهز</string>
+
+    <string name="help_text"><b>كيف أميّز بين النسختين؟</b>\nعلى أيقونة النسخة الثانية حقيبة صغيرة. ويمكنك تسمية كل نسخة من «خيارات».\n\n<b>أين أجد النسخة الثانية؟</b>\nافتح هذا التطبيق واضغط «الثانية». أو اضغط «خيارات» وضعها على الشاشة الرئيسية.\n\n<b>التطبيق لا يعمل بعد نسخه؟</b>\nبعض تطبيقات البنوك لا تقبل إلا التثبيت من Google Play. احذف النسخة الثانية، وافتح متجر Play الثاني من الزر أدناه، وسجّل الدخول، وثبّت التطبيق منه.\n\n<b>كيف أحدّث النسخة الثانية؟</b>\nحدّث النسخة الأولى، ثم انسخ التطبيق مرة أخرى من «انسخ تطبيقًا». يبقى حسابك كما هو.\n\n<b>قبل إزالة هذا التطبيق</b>\nحذف «ملف العمل» من إعدادات الهاتف يحذف كل النسخ الثانية وبياناتها.</string>
+    <string name="help_play">افتح متجر Play الثاني</string>
+    <string name="help_play_missing">لم نجد Google Play على هذا الهاتف</string>
+    <string name="help_about">نسختان %1$s. برنامج حر برخصة GNU GPL v3، مبني على Shelter من Peter Cai. لا علاقة له بأي بنك أو شركة محافظ.</string>
+</resources>

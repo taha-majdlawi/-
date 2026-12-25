@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">Two Copies</string>
+    <string name="device_admin_desc">Keeps the second copy of your apps separate from the first.</string>
+    <string name="back">Back</string>
+    <string name="help">Help</string>
+    <string name="cancel">Cancel</string>
+    <string name="retry">Try again</string>
+
+    <string name="setup_title">Two copies of one app</string>
+    <string name="setup_text">For example: two wallets on one phone, each with its own account.\n\nPress the button, then accept the screens your phone shows. This happens only once.</string>
+    <string name="setup_note">No ads. Your copied apps use the internet as usual.</string>
+    <string name="setup_start">Start</string>
+    <string name="setup_wait_title">Please wait</string>
+    <string name="setup_wait_text">Preparing the place for the second copies…</string>
+    <string name="setup_failed_title">It did not finish</string>
+    <string name="setup_failed_text">If you pressed Cancel, just try again.\n\nIf it keeps failing, your phone may already have a “work profile” from another app. Remove it from the phone Settings, under Accounts, and try again.</string>
+
+    <string name="loading">One moment…</string>
+    <string name="add_copy">Copy an app</string>
+    <string name="empty_title">No copies yet</string>
+    <string name="empty_text">Press the button below and choose the app you want twice.</string>
+    <string name="copy_first">First</string>
+    <string name="copy_second">Second</string>
+    <string name="open_copy">Open %1$s: %2$s</string>
+    <string name="options">Options</string>
+    <string name="options_for">Options for %1$s</string>
+
+    <string name="pick_title">Which app?</string>
+    <string name="search">Search by name</string>
+    <string name="pick_nothing">No app with this name. The app must be installed on your phone first.</string>
+    <string name="copy">Copy</string>
+    <string name="copied_already">Copied</string>
+    <string name="confirm_copy_title">Copy %1$s?</string>
+    <string name="confirm_copy_text">Your phone will ask for permission. Press “Install”.\n\nIf it says installing is not allowed, press “Settings”, turn the switch on, then go back.</string>
+    <string name="app_installing">Copying…</string>
+    <string name="copy_done_title">The second copy is ready</string>
+    <string name="copy_done_text">%1$s now has two copies. The second one is empty: open it and sign in with the other account.</string>
+    <string name="open_now">Open it</string>
+    <string name="later">Later</string>
+    <string name="copy_failed_title">The app was not copied</string>
+    <string name="copy_failed_text">Try again and press “Install” when your phone asks.</string>
+
+    <string name="option_names">Change the names</string>
+    <string name="option_shortcut">Put the second copy on the home screen</string>
+    <string name="option_delete">Delete the second copy</string>
+    <string name="names_text">Give each copy a name you will recognise, such as “Mine” and “Family”.</string>
+    <string name="save">Save</string>
+    <string name="delete_title">Delete the second copy of %1$s?</string>
+    <string name="delete_text">You will be signed out of the second copy and its data on this phone will be erased. The first copy is not affected.</string>
+    <string name="delete">Delete</string>
+    <string name="delete_done">The second copy was deleted</string>
+    <string name="unsupported_launcher">Your home screen does not support adding icons</string>
+
+    <string name="space_off_title">The second copies are turned off</string>
+    <string name="space_off_text">Your phone has paused the “work profile”. Turn it on from the message your phone shows or from the quick settings at the top of the screen, then try again.</string>
+    <string name="space_missing">The second copies were removed from this phone. Open the app to set it up again.</string>
+    <string name="launch_fail">This app could not be opened</string>
+    <string name="service_title">Two Copies</string>
+    <string name="service_desc">Ready</string>
+
+    <string name="help_text"><b>How do I tell the copies apart?</b>\nThe second copy has a small briefcase badge on its icon. You can also name each copy from “Options”.\n\n<b>Where is my second copy?</b>\nOpen this app and press “Second”. Or press “Options” and put it on the home screen.\n\n<b>An app does not work after copying?</b>\nSome banking apps only accept installs from Google Play. Delete the second copy, open the second Play Store below, sign in, and install the app there.\n\n<b>How do I update the second copy?</b>\nUpdate the first copy, then copy the app again from “Copy an app”. Your account stays.\n\n<b>Before removing this app</b>\nRemoving the “work profile” from the phone Settings deletes all second copies and their data.</string>
+    <string name="help_play">Open the second Play Store</string>
+    <string name="help_play_missing">Google Play was not found on this phone</string>
+    <string name="help_about">Two Copies %1$s. Free software under the GNU GPL v3, based on Shelter by Peter Cai. Not affiliated with any bank or wallet company.</string>
+</resources>

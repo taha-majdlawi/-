@@ -1,0 +1,20 @@
+// IShelterService.aidl
+package net.typeblog.shelter.services;
+
+import android.content.pm.ApplicationInfo;
+
+import net.typeblog.shelter.services.IAppInstallCallback;
+import net.typeblog.shelter.services.IGetAppsCallback;
+import net.typeblog.shelter.services.ILoadIconCallback;
+import net.typeblog.shelter.services.IStartActivityProxy;
+import net.typeblog.shelter.util.ApplicationInfoWrapper;
+
+interface IShelterService {
+    void ping();
+    void stopShelterService(boolean kill);
+    void getApps(IGetAppsCallback callback, boolean showAll);
+    void loadIcon(in ApplicationInfoWrapper info, ILoadIconCallback callback);
+    void installApp(in ApplicationInfoWrapper app, IAppInstallCallback callback);
+    void uninstallApp(in ApplicationInfoWrapper app, IAppInstallCallback callback);
+    void setStartActivityProxy(in IStartActivityProxy proxy);
+}

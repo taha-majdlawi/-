@@ -1,0 +1,10 @@
+<resources>
+    <color name="primary">#84D6C8</color>
+    <color name="on_primary">#003730</color>
+    <color name="background">#0E1513</color>
+    <color name="card">#1B2422</color>
+    <color name="text">#EAF1EF</color>
+    <color name="text_secondary">#C2CDCA</color>
+    <color name="outline">#8C9A96</color>
+    <color name="danger">#F2B8B5</color>
+</resources>
